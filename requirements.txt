@@ -1,0 +1,4 @@
+These are the requirements for a maze solving program to be written in C++
+The maze should be drawn by the user in a terminal window using a TUI style interface.
+The user should press a key asking for the computer to solve the maze.
+The computer should slowly animate the solution of the maze.
